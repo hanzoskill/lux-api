@@ -1,0 +1,6 @@
+{
+  "name": "lux-api",
+  "description": "Interact with 100+ blockchains via Lux Cloud APIs. Covers EVM and non-EVM chains with RPC, data, token, NFT, webhook, and wallet APIs.",
+  "tags": ["blockchain", "web3", "rpc", "api", "lux"],
+  "author": "hanzo-bot"
+}
